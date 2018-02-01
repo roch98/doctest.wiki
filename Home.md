@@ -13,7 +13,7 @@ Now we will go over each step in more details, providing some example requests.
 
 `POST https://sandbox.clickworker.com/api/marketplace/v2/customer/task_templates`
 
-`
+```xml
 <task_template>
   <code>my_project</code>
   <name>Web-Recherche</name>
@@ -68,7 +68,7 @@ type="application/xml"/>
     </elements>
   </form>
 </task_template>
-`
+```
 
 In the code-property you need to set a unique id for your template. In this case we set it to „my_project“.
 You can configure different attributes to specify your target crowd:
