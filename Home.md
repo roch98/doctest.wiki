@@ -11,8 +11,10 @@ Now we will go over each step in more details, providing some example requests.
 
 ## Create a task template:
 
-POST https://sandbox.clickworker.com/api/marketplace/v2/customer/task_templates
-`<task_template>
+`POST https://sandbox.clickworker.com/api/marketplace/v2/customer/task_templates`
+
+`
+<task_template>
   <code>my_project</code>
   <name>Web-Recherche</name>
   <titles>
@@ -65,7 +67,8 @@ type="application/xml"/>
       <sort_order>10</sort_order>
     </elements>
   </form>
-</task_template>`
+</task_template>
+`
 
 In the code-property you need to set a unique id for your template. In this case we set it to „my_project“.
 You can configure different attributes to specify your target crowd:
