@@ -1,4 +1,4 @@
-# How to host your own iframe-task
+# Introduction
 If you want to use your own webserver to host a task-form, you can now integrate this form as an iframe in the clickworker workspace. Clickworkers can than work inside the iframe and submit the results.
 
 The complete process works as follows:
